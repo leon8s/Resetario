@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="colorPrimary">#FF6B35</color>
+    <color name="colorPrimaryDark">#E55A2B</color>
+    <color name="colorPrimaryLight">#FFE8DC</color>
+    <color name="colorAccent">#4ECDC4</color>
+    <color name="colorAccentLight">#D4F5F3</color>
+    
+    <!-- Fondos -->
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    
+    <!-- Textos -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextHint">#BDBDBD</color>
+    
+    <!-- Favoritos -->
+    <color name="colorFavorite">#E91E63</color>
+    <color name="colorFavoriteLight">#FCE4EC</color>
+    
+    <!-- Estados -->
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorWarning">#FFC107</color>
+    <color name="colorError">#F44336</color>
+    
+    <!-- Grises -->
+    <color name="colorGrayLight">#E0E0E0</color>
+    <color name="colorGrayMedium">#9E9E9E</color>
+    <color name="colorGrayDark">#616161</color>
+    
+    <!-- Overlay -->
+    <color name="colorOverlay">#80000000</color>
+    <color name="colorScrim">#B3000000</color>
+    
+    <!-- Categorías -->
+    <color name="colorCarnes">#D32F2F</color>
+    <color name="colorPostres">#E91E63</color>
+    <color name="colorBebidas">#2196F3</color>
+    <color name="colorEnsaladas">#4CAF50</color>
+    <color name="colorSopas">#FF9800</color>
+    <color name="colorPastas">#795548</color>
+    <color name="colorDesayunos">#FFC107</color>
+</resources>

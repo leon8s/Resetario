@@ -1,0 +1,17 @@
+<resources>
+    <!-- Colores principales -->
+    <color name="colorPrimary">#1F3A5F</color>
+    <color name="colorPrimaryDark">#14263D</color>
+    <color name="colorAccent">#3D8BFF</color>
+
+    <!-- Fondos -->
+    <color name="colorBackground">#121212</color>
+    <color name="colorCardBackground">#1E1E1E</color>
+
+    <!-- Textos -->
+    <color name="colorTextPrimary">#E0E0E0</color>
+    <color name="colorTextSecondary">#A5A5A5</color>
+
+    <!-- Extras -->
+    <color name="colorError">#CF6679</color>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        
+        <item
+            android:id="@+id/nav_inicio"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_inicio" />
+
+        <item
+            android:id="@+id/nav_mis_recetas"
+            android:icon="@drawable/ic_recipe"
+            android:title="@string/menu_mis_recetas" />
+
+        <item
+            android:id="@+id/nav_favoritos"
+            android:icon="@drawable/ic_favorite_border"
+            android:title="@string/menu_favoritos" />
+
+        <item
+            android:id="@+id/nav_categorias"
+            android:icon="@drawable/ic_category"
+            android:title="@string/menu_categorias" />
+
+    </group>
+
+    <item android:title="Más opciones">
+        <menu>
+
+            <item
+                android:id="@+id/nav_acerca_de"
+                android:icon="@drawable/ic_info"
+                android:title="@string/menu_acerca_de" />
+
+            <item
+                android:id="@+id/nav_ajustes"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/menu_ajustes" />
+
+        </menu>
+    </item>
+
+</menu>

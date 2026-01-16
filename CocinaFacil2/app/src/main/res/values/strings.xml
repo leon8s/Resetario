@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cocina Fácil</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Abrir menú</string>
+    <string name="navigation_drawer_close">Cerrar menú</string>
+    
+    <!-- Menú principal -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_mis_recetas">Mis Recetas</string>
+    <string name="menu_favoritos">Favoritos</string>
+    <string name="menu_categorias">Categorías</string>
+    <string name="menu_acerca_de">Acerca de</string>
+    <string name="menu_ajustes">Ajustes</string>
+    
+    <!-- Acciones -->
+    <string name="action_search">Buscar</string>
+    <string name="action_editar">Editar</string>
+    <string name="action_eliminar">Eliminar</string>
+    <string name="action_compartir">Compartir</string>
+    
+    <!-- Formulario de receta -->
+    <string name="hint_nombre">Nombre de la receta</string>
+    <string name="hint_ingredientes">Lista de ingredientes…</string>
+    <string name="hint_pasos">Pasos de preparación…</string>
+    <string name="hint_buscar">Buscar recetas…</string>
+    
+    <!-- Categorías -->
+    <string name="categoria_todas">Todas</string>
+    <string name="categoria_carnes">Carnes</string>
+    <string name="categoria_postres">Postres</string>
+    <string name="categoria_bebidas">Bebidas</string>
+    <string name="categoria_ensaladas">Ensaladas</string>
+    <string name="categoria_sopas">Sopas</string>
+    <string name="categoria_pastas">Pastas</string>
+    <string name="categoria_desayunos">Desayunos</string>
+    <string name="categoria_mariscos">Mariscos</string>
+    <string name="categoria_vegetariano">Vegetariano</string>
+    <string name="categoria_snacks">Snacks</string>
+    <string name="categoria_otros">Otros</string>
+    
+    <!-- Mensajes -->
+    <string name="msg_receta_guardada">Receta guardada exitosamente</string>
+    <string name="msg_receta_actualizada">Receta actualizada</string>
+    <string name="msg_receta_eliminada">Receta eliminada</string>
+    <string name="msg_agregado_favoritos">Agregado a favoritos</string>
+    <string name="msg_eliminado_favoritos">Eliminado de favoritos</string>
+    <string name="msg_error">Ha ocurrido un error</string>
+    <string name="msg_campo_requerido">Este campo es requerido</string>
+    <string name="msg_selecciona_categoria">Selecciona una categoría</string>
+    
+    <!-- Diálogos -->
+    <string name="dialog_eliminar_titulo">Eliminar receta</string>
+    <string name="dialog_eliminar_mensaje">¿Estás seguro de que deseas eliminar esta receta?</string>
+    <string name="dialog_cancelar_titulo">¿Descartar cambios?</string>
+    <string name="dialog_cancelar_mensaje">Se perderán los cambios no guardados</string>
+    
+    <!-- Botones -->
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_si">Sí</string>
+    <string name="btn_no">No</string>
+    <string name="btn_actualizar">Actualizar</string>
+    
+    <!-- Vistas vacías -->
+    <string name="empty_recetas">No tienes recetas aún\n¡Agrega tu primera receta!</string>
+    <string name="empty_favoritos">No tienes recetas favoritas\n❤️ Marca una receta como favorita</string>
+    <string name="empty_categoria">No hay recetas en esta categoría</string>
+    <string name="empty_busqueda">No se encontraron resultados</string>
+    
+    <!-- Reconocimiento de voz -->
+    <string name="voz_nombre">Diga el nombre de la receta</string>
+    <string name="voz_ingredientes">Dicte los ingredientes</string>
+    <string name="voz_pasos">Dicte los pasos de preparación</string>
+    <string name="voz_no_disponible">Reconocimiento de voz no disponible</string>
+    
+    <!-- Imagen -->
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="tomar_foto">Tomar foto</string>
+    <string name="elegir_galeria">Elegir de galería</string>
+    
+    <!-- Content descriptions -->
+    <string name="cd_receta_imagen">Imagen de la receta</string>
+    <string name="cd_favorito">Marcar como favorito</string>
+    <string name="cd_microfono">Dictar por voz</string>
+    <string name="cd_agregar">Agregar receta</string>
+</resources>
